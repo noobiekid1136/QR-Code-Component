@@ -1,0 +1,54 @@
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+* {
+  font-size: 12px;
+  text-align: center;
+  font-family: "Poppins";
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a {
+  color: hsl(229, 18%, 82%);
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #d5e1ef;
+  width: 100vw;
+  height: 100vh;
+}
+.QR-code {
+  height: 499px;
+  width: 320px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 15px;
+}
+.imagediv {
+  width: 288px;
+  height: 288px;
+  background: url(images/image-qr-code.png);
+  background-size: cover;
+  border-radius: 10px;
+}
+.text {
+  margin-top: 10px;
+  padding: 5px;
+}
+h2 {
+  font-size: 19px;
+  word-spacing: 0.1rem;
+  line-height: 1.2;
+  margin-bottom: 15px;
+  margin-top: 10px;
+}
+p {
+  font-size: 14px;
+  color: #6f7777;
+  text-align: center;
+}
